@@ -1,5 +1,8 @@
 # 💫 About Me:
-🔭 **I'm currently working on** Angular and TypeScript front-end projects, and building mobile apps with Flutter and Dart. 👯 **I'm looking to collaborate on** front-end and Flutter projects where I can learn from other developers. 🤝 **I'm looking to improve** writing clean, readable code and building interfaces that stay simple as they grow. 🌱 **I'm currently learning** Flutter and Dart, and going deeper into Angular and TypeScript. 💬 **Ask me about** Angular, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Flutter, Dart and Git. ⚡ **Fun fact** I'm a computer science student at Benha University, and I learn best by shipping small projects end to end.
+- 🔭 **Currently working on** Angular and TypeScript front-end projects, and building mobile apps with Flutter and Dart. Open to collaborating on front-end and Flutter projects where I can learn from other developers.
+- 🌱 **Currently learning** Flutter and Dart, going deeper into Angular and TypeScript, and writing clean, readable code that stays simple as it grows.
+- 💬 **Ask me about** Angular, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Flutter, Dart and Git.
+- ⚡ **Fun fact** I'm a computer science student at Benha University, and I learn best by shipping small projects end to end.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/islam-ayman-b7239b345/) [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/islamam112006-hash)
